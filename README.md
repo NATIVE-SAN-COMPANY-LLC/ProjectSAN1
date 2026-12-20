@@ -1,2 +1,2 @@
-# ProjectSAN1
+# sanexchange
 Osiyo! (Hello All!)
